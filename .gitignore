@@ -1,0 +1,23 @@
+# Executed notebook copies (large, with output)
+starter-kit-*.ipynb
+getting-started-executed.ipynb
+flood-comparison*.ipynb
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Demo outputs (generated)
+demo_outputs/
+
+# Slides (separate from starter kit)
+*.pptx
+slides-content.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.env
